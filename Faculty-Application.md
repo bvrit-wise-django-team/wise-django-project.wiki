@@ -11,3 +11,7 @@
 ##Functional Requirements
 1.Get the details of students.
 2.Faculty can access student profiles.
+
+##Test Cases
+1.Faculty can only view student profiles.
+2.Faculty cannot edit the student profiles.
