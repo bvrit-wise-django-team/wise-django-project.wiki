@@ -11,3 +11,8 @@
 1.get the details of student from the student module
 
 2.download resume in PDF format
+
+##TESTCASES
+1.To test whether the details from the student application are retrieved correctly
+2.To test for getting the good pdf format of generated resume
+3.to test if the student details are correct or not.
