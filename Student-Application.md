@@ -2,9 +2,12 @@
 * Updating Profile
 * Viewing feedback received from faculty.
 * Viewing information about the companies.
+
 ##Developer Requirments
 * companies are filtered as per requirements
+
 ##Functional Requirments
+
 ##Test Cases
 * Students can only view others profile but can't edit them
 * Checking profiles are updated properly
