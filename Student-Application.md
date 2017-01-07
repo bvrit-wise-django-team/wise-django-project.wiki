@@ -1,14 +1,15 @@
-##User Requirments
-* Editing Profile
+##User Requirements
+* View, Add, Update and delete Profile details
+* Upload photo 
 * Viewing feedback received from faculty.
 * Viewing information about the companies.
  
 
-##Developer Requirments
-* Showing the information of the companies
+##Developer Requirements
+* Displaying the information of the companies
 * Front-end page should be created so that student can perform required tasks
 
-##Functional Requirments
+##Functional Requirements
 * Perform CRUD operations to manipulate student data.
 * Store and retrieve data from database.
 * Validation of Data.
@@ -17,4 +18,4 @@
 * Students can only view others profile but can't edit them
 * Checking profiles are updated properly
 * Student should be restricted from editing remarks given by faculty
-* 
+ 
