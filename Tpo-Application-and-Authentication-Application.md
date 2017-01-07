@@ -12,7 +12,7 @@
 
 
 
-##Developer Requirements
+**Developer Requirements**
 1.Students can view their profile.
 
 2.Students can build their resume.
@@ -21,7 +21,7 @@
 
 
 
-##Functional Requirements
+**Functional Requirements**
 1.Get the details of different companies.
 
 
@@ -29,7 +29,7 @@
 
 
 
-##Test Cases
+**Test Cases**
 1.Students cannot view Faculty application.
 
 
