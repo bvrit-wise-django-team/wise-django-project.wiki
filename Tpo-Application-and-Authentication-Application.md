@@ -4,7 +4,9 @@
 
 **USER REQUIREMENTS**
 
- Username ;
+1:Authentication for Student,Admin,Faculty.
+
+2:Change Password.
 Password ;
 Role(i.e.,Admin,Student,Faculty) - for enabling only required functions according to roles.
 
