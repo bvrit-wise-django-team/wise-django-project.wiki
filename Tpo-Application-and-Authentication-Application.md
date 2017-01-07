@@ -5,7 +5,7 @@
 **User Requirements**
 
 
-1.Authentication for Student,Admin,Faculty.
+1.Get the access to use application.
 
 
 2.Change Password.
@@ -15,27 +15,29 @@
 **Developer Requirements**
 
 
-1.Students can access requirements document from TPO.
+1.Requirements document from Company(Recruiter).
+
+
+2.Role(Student,Admin,Faculty) of the user to give authentication access.
 
 
 
 **Functional Requirements**
 
 
-1.Get the details of different companies.
+1.Filter students according to eligibility criteria.
 
 
-2.Students can download their resume.
+2.Send list of eligible students to Recruiter.
 
 
 
 **Test Cases**
 
 
-1.Students cannot view Faculty application.
+1.Company(TPO) people can view student profiles.
 
 
-2.Faculty cannot edit the student profiles.
 
 
  
