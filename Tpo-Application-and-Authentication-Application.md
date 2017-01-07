@@ -15,11 +15,7 @@
 **Developer Requirements**
 
 
-1.Students can view their profile.
-
-2.Students can build their resume.
-
-3.Students can view the company description.
+1.Students can access requirements document from TPO.
 
 
 
