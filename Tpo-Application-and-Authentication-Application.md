@@ -1,8 +1,12 @@
 
-**MODEL**
+**Authentication and TPO Application**
 
-For Login the requirements are:
-Username ;
+For Authentication Application
+
+
+USER REQUIREMENTS
+
+ Username ;
 Password ;
 Role(i.e.,Admin,Student,Faculty) - for enabling only required functions according to roles.
 
