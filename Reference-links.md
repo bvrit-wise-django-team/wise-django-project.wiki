@@ -1,1 +1,1 @@
-.
+http://mission-rnd.github.io/C/Getting_Started_on_C_Projects.htm -- Git reference link
