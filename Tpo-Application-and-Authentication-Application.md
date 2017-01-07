@@ -2,7 +2,7 @@
 
 ##For Authentication Application
 
-##User Requirements
+**User Requirements**
 1.Authentication for Student,Admin,Faculty.
 2.Change Password.
 
