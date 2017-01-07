@@ -1,15 +1,21 @@
-****
-**For Authentication Application**
+##Authentication Application and TPO Application
 
+##For Authentication Application
 
-**USER REQUIREMENTS**
+##User Requirements
+1.Authentication for Student,Admin,Faculty.
+2.Change Password.
 
-1:Authentication for Student,Admin,Faculty.
+##Developer Requirements
+1.Grading sheets are to be created so that Faculty can grade the students.
 
-2:Change Password.
+##Functional Requirements
+1.Get the details of students.
+2.Faculty can access student profiles.
 
-
-
+##Test Cases
+1.Faculty can only view student profiles.
+2.Faculty cannot edit the student profiles.
 For TPO:
 Name ;
 Location ;
