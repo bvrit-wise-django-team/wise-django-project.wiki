@@ -19,6 +19,8 @@
 
  2.Faculty cannot edit the student profiles.
 
+
+
 **There is almost nothing here!** 
 
-Forexample, what is "student profile"?
+For example, what is "student profile"?
