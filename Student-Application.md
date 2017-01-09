@@ -18,4 +18,11 @@
 * Students can only view others profile but can't edit them.
 * Checking profiles are updated properly.
 * Student should be restricted from editing remarks given by faculty.
-* Checking if company information in vissible to student or not. 
+* Checking if company information in visible to student or not. 
+
+This is more complete than others.
+
+But still far from what it needs to eb.
+
+Specify student details to start 
+
