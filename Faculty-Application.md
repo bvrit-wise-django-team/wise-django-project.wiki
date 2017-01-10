@@ -2,22 +2,24 @@
 ##Faculty Application
 
 ##User Requirements
- 1.Faculty has access to all student profiles.
+ 1.Viewing information about students.
 
- 2.Faculty give remarks to student profiles.
+ 2.Giving remarks to students.
 
 ##Developer Requirements
- 1.Grading sheets are to be created so that Faculty can grade the students.
+ 1.Student database connection.
 
+ 2.Front end to view student information.
 ##Functional Requirements
- 1.Get the details of students.
+ 1.Get access to student profiles.
 
- 2.Faculty can access student profiles.
-
+ 2.Specifying the time at which the faculty made the remarks.
 ##Test Cases
- 1.Faculty can only view student profiles.
+ 1.Faculty should be able to view student information.
 
- 2.Faculty cannot edit the student profiles.
+ 2.Faculty should not be able to edit the student information.
+
+ 3.Check if the remarks posted successfully
 
 
 
