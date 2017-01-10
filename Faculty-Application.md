@@ -5,7 +5,6 @@
  1.Viewing information about students.
 
  2.Giving remarks to students.
-
 ##Developer Requirements
  1.Student database connection.
 
