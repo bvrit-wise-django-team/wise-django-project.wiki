@@ -10,7 +10,7 @@
 
  2.Front end to view student information.
 ##Functional Requirements
- 1.Get access to student profiles.
+ 1.Get access to student details.
 
  2.Specifying the time at which the faculty made the remarks.
 ##Test Cases
