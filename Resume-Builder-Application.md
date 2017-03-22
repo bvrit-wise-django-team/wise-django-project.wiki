@@ -15,7 +15,7 @@ Tasks Assigned:
 
 3.Designing latex template for resume 
 
-[.](https://drive.google.com/file/d/0BzCP4suaZpTySF9seWRqekFYUW8/view?usp=sharing)
+Design of wireframe : https://drive.google.com/file/d/0BzCP4suaZpTySF9seWRqekFYUW8/view?usp=sharing
 
 
 
