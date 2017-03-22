@@ -18,5 +18,5 @@ Tasks Assigned:
 Design of wireframe : https://drive.google.com/file/d/0BzCP4suaZpTySF9seWRqekFYUW8/view?usp=sharing
 
 
-
+Design for wireframe : https://www.gliffy.com/go/share/sxsos299hccfe36r2ujh
 
