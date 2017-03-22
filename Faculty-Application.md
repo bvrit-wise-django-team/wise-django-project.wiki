@@ -11,8 +11,8 @@ Team Members:
 
 Tasks Assigned:  
 
->Creating a form which displays Student's ID and Notifications.  
+Creating a form which displays Student's ID and Notifications.  
 
->Creating Models for remarks and suggestions.
+Creating Models for remarks and suggestions.
 
 
