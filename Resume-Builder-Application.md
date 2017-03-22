@@ -15,6 +15,8 @@ Tasks Assigned:
 
 3.Designing latex template for resume 
 
-![.](https://drive.google.com/file/d/0BzCP4suaZpTySF9seWRqekFYUW8/view?usp=sharing)
+[.](https://drive.google.com/file/d/0BzCP4suaZpTySF9seWRqekFYUW8/view?usp=sharing)
+
+
 
 
