@@ -10,11 +10,11 @@ Lakshmidevi
 
 ##Tasks assigned::
 
-1.Designing the UI page for the TPO
+1.Designing the front end UI page for the TPO
 
-2.Creating another html page for entering drive and placed candidate details
+2.Creating another form for entering drive and placed candidate details
 
-3.Writing models 
+3.Writing models for storing drive name and placed student name
 
 4.Sending notifications for student and faculty through notifications table
 
